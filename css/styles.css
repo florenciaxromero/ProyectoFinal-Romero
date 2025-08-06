@@ -1,0 +1,204 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #fffaf7;
+  color: #333;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #fcebe2;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+.navbar a,
+.btn-navbar {
+  text-decoration: none;
+  color: #d28d88;
+  font-weight: bold;
+  transition: color 0.3s;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.navbar a:hover,
+.btn-navbar:hover {
+  color: #b06666;
+}
+
+/* Header */
+header {
+  background-color: #ffe4df;
+  text-align: center;
+  padding: 2rem;
+}
+
+header h1 {
+  font-size: 2rem;
+  color: #b86b6b;
+}
+
+/* Carrusel Bootstrap */
+.carousel-inner img {
+  max-height: 400px;
+  object-fit: cover;
+}
+
+/* Título Productos */
+.titulo-productos {
+  text-align: center;
+  padding: 2rem 0 1rem;
+}
+
+.titulo-productos h2 {
+  color: #cc7f76;
+}
+
+/* Productos */
+.productos-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  padding: 2rem;
+}
+
+.producto {
+  background-color: #fff0ec;
+  border: 1px solid #f2dcd5;
+  border-radius: 12px;
+  padding: 1rem;
+  width: 250px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s;
+}
+
+.producto:hover {
+  transform: translateY(-5px);
+}
+
+.producto img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.producto h3 {
+  margin: 0.5rem 0;
+  color: #a56363;
+}
+
+.producto p {
+  margin: 0.5rem 0;
+  font-weight: bold;
+  color: #555;
+}
+
+.btn-agregar {
+  background-color: #ffd1c1;
+  color: #6d4c41;
+  border: none;
+  padding: 0.5rem 1rem;
+  margin-top: 0.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.btn-agregar:hover {
+  background-color: #fbb8a9;
+}
+
+/* Modal Carrito */
+#modalCarrito {
+  position: fixed;
+  top: 10%;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #fffaf7;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  width: 90%;
+  max-width: 500px;
+}
+
+.modal-content h2 {
+  color: #d77f76;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.modal-content p,
+.modal-content label {
+  color: #555;
+}
+
+.modal-content input,
+.modal-content select {
+  width: 100%;
+  padding: 0.5rem;
+  margin: 0.5rem 0 1rem;
+  border-radius: 8px;
+  border: 1px solid #eccfc2;
+}
+
+.btn-pago {
+  background-color: #ffe3c2;
+  color: #4e342e;
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 1rem;
+}
+
+.btn-pago:hover {
+  background-color: #fdd6a6;
+}
+
+/* Footer */
+footer {
+  background-color: #fcebe2;
+  color: #a77c73;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+  margin-top: 3rem;
+}
+
+footer .legales {
+  font-size: 0.8rem;
+  margin-top: 0.5rem;
+  color: #cba79c;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .productos-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .producto {
+    width: 80%;
+  }
+}

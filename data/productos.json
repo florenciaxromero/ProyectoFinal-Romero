@@ -1,0 +1,45 @@
+[
+  {
+    "id": 1,
+    "nombre": "Remera oversize",
+    "precio": 3990,
+    "imagen": "https://plus.unsplash.com/premium_photo-1690349404248-3ddd9be40eb1?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "stock": 4
+  },
+  {
+    "id": 2,
+    "nombre": "Jean mom fit",
+    "precio": 6990,
+    "imagen": "https://plus.unsplash.com/premium_photo-1689977493146-ed929d07d97e?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "stock": 2
+  },
+  {
+    "id": 3,
+    "nombre": "Campera denim",
+    "precio": 11500,
+    "imagen": "https://images.unsplash.com/photo-1519803786820-8f866133444d?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "stock": 3
+  },
+  {
+    "id": 4,
+    "nombre": "Buzo canguro",
+    "precio": 8900,
+    "imagen": "https://plus.unsplash.com/premium_photo-1673356302125-c77491af8735?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "stock": 6
+  },
+  {
+    "id": 5,
+    "nombre": "Pantalón cargo",
+    "precio": 7450,
+    "imagen": "https://plus.unsplash.com/premium_photo-1698339571239-8c65d17adab7?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "stock": 4
+  },
+
+  {
+    "id": 6,
+    "nombre": "Zapatillas urbanas",
+    "precio": 16500,
+    "imagen": "https://images.unsplash.com/photo-1603808033192-082d6919d3e1?q=80&w=715&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "stock": 5
+  }
+]
